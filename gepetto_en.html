@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gepetto's Club - Creative Apps for Enthusiasts</title>
+
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-EJY2W0NXGF"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-EJY2W0NXGF');
+      gtag('event', 'website_gepetto_main_load');
+    </script>
+
+    <link rel="canonical" href="https://gepetto.club/gepetto_en.html">
+    <link rel="alternate" hreflang="en" href="https://gepetto.club/gepetto_en.html">
+    <link rel="alternate" hreflang="pt" href="https://gepetto.club/gepetto_pt.html">
+    <link rel="alternate" hreflang="es" href="https://gepetto.club/gepetto_es.html">
+    <link rel="alternate" hreflang="fr" href="https://gepetto.club/gepetto_fr.html">
+    <link rel="alternate" hreflang="it" href="https://gepetto.club/gepetto_it.html">
+    <link rel="alternate" hreflang="de" href="https://gepetto.club/gepetto_de.html">
+    <link rel="alternate" hreflang="x-default" href="https://gepetto.club/gepetto.html">
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+
+    <style>
+        :root {
+            --primary-color: #e63946;
+            --secondary-color: #1d3557;
+            --accent-color: #a8dadc;
+            --bg-color: #f1faee;
+            --text-color: #1d3557;
+            --light-text: #f1faee;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: var(--text-color);
+            background-color: var(--bg-color);
+        }
+
+        header {
+            background: linear-gradient(135deg, var(--secondary-color) 0%, #457b9d 100%);
+            color: var(--light-text);
+            padding: 4rem 2rem;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .header-content {
+            position: relative;
+            z-index: 2;
+        }
+
+        header h1 {
+            font-size: 3.5rem;
+            margin-bottom: 1rem;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        header p {
+            font-size: 1.25rem;
+            opacity: 0.9;
+            max-width: 800px;
+            margin: 0 auto 2rem;
+        }
+
+        .hero-image {
+            width: 180px;
+            height: 180px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 5px solid var(--accent-color);
+            margin-bottom: 2rem;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+        }
+
+        .cta-button {
+            display: inline-block;
+            background-color: var(--primary-color);
+            color: white;
+            padding: 1rem 2rem;
+            text-decoration: none;
+            border-radius: 50px;
+            font-weight: bold;
+            font-size: 1.2rem;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            box-shadow: 0 4px 15px rgba(230, 57, 70, 0.4);
+        }
+
+        .cta-button:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 6px 20px rgba(230, 57, 70, 0.6);
+        }
+
+        section {
+            padding: 5rem 2rem;
+            max-width: 1100px;
+            margin: 0 auto;
+        }
+
+        .app-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2.5rem;
+            padding: 2rem 0;
+        }
+
+        .app-card {
+            background: white;
+            padding: 2.5rem;
+            border-radius: 20px;
+            box-shadow: 0 15px 35px rgba(0,0,0,0.1);
+            text-align: center;
+            transition: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .app-card:hover {
+            transform: translateY(-15px);
+            box-shadow: 0 20px 45px rgba(0,0,0,0.15);
+        }
+
+        .app-icon {
+            width: 100px;
+            height: 100px;
+            border-radius: 22px;
+            margin-bottom: 1.5rem;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+
+        .app-card h3 {
+            color: var(--secondary-color);
+            font-size: 1.5rem;
+            margin-bottom: 1rem;
+        }
+
+        .app-card p {
+            color: #666;
+            font-size: 0.95rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .club-promo {
+            background-color: var(--accent-color);
+            color: var(--secondary-color);
+            padding: 4rem 2rem;
+            text-align: center;
+            border-radius: 30px;
+            margin-top: 4rem;
+        }
+
+        .club-promo h2 {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+        }
+
+        footer {
+            background-color: var(--secondary-color);
+            color: white;
+            padding: 3rem 2rem;
+            text-align: center;
+        }
+
+        .footer-links {
+            margin-bottom: 2rem;
+        }
+
+        .footer-links a {
+            color: var(--accent-color);
+            margin: 0 1rem;
+            text-decoration: none;
+        }
+
+        @media (max-width: 768px) {
+            header h1 {
+                font-size: 2.5rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="header-content">
+            <img src="gepetto.jpg" alt="Gepetto" class="hero-image">
+            <h1>Welcome to Gepetto's Club</h1>
+            <p>Bringing passion and precision to your digital world. Explore our collection of specialized tools and interactive experiences.</p>
+        </div>
+    </header>
+
+    <section id="apps">
+        <h2 style="text-align: center; margin-bottom: 1rem; font-size: 2.5rem;">The Collection</h2>
+        <p style="text-align: center; color: #666; max-width: 600px; margin: 0 auto 3rem;">From precision racing timing to organized collections, Gepetto's apps are built for those who love detail.</p>
+
+        <div class="app-grid">
+            <!-- Slot Car Lap Counter -->
+            <div class="app-card">
+                <div>
+                    <img src="icon.png" alt="Slot Car Lap Counter and Timing System" class="app-icon">
+                    <h3>Slot Car Lap Counter and Timing System</h3>
+                    <p>Camera-based race timing and scoring system powered by a multi-device local network. Available for Android, Desktop, and Web.</p>
+                </div>
+                <a href="lapcounter/lapcounterlanding.html" class="cta-button">View Details</a>
+            </div>
+
+            <!-- Fun House -->
+            <div class="app-card">
+                <div>
+                    <img src="funhouseicon.png" alt="Fun House" class="app-icon">
+                    <h3>Fun House</h3>
+                    <p>A collection of games and interactive fun for all ages. Discover the playful side of Gepetto's Club.</p>
+                </div>
+                <a href="https://play.google.com/store/apps/details?id=com.gepetto.gamescollection" class="cta-button">Play Store</a>
+            </div>
+
+            <!-- Toy Collection -->
+            <div class="app-card">
+                <div>
+                    <img src="toycollection.png" alt="Toy Collection" class="app-icon">
+                    <h3>Toy Collection</h3>
+                    <p>Gepetto's collection of models, cars, and treasures.</p>
+                </div>
+                <a href="database/toycollectionlanding.html" class="cta-button">View Details</a>
+            </div>
+
+            <!-- QR Scanner -->
+            <div class="app-card">
+                <div>
+                    <img src="qrcode.png" alt="QR Scanner" class="app-icon">
+                    <h3>QR Code Scanner</h3>
+                    <p>A clean, fast, and secure scanner without the clutter. Pure utility from Gepetto's workshop.</p>
+                </div>
+                <a href="https://play.google.com/store/apps/details?id=com.valdetaro.scanner" class="cta-button">Play Store</a>
+            </div>
+        </div>
+
+        <div class="club-promo">
+            <h2>Join Gepetto's Club</h2>
+            <p>Our community is built on a love for hobbies, technology, and craftsmanship. Every app is a labor of love.</p>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-links">
+            <a href="gepetto_en.html">Gepetto's Club</a>
+            <a href="privacypolicy.html">Privacy Policy</a>
+        </div>
+        <p>&copy; 2026 Gepetto's Club Workshop. Built with passion for enthusiasts everywhere.</p>
+    </footer>
+</body>
+</html>

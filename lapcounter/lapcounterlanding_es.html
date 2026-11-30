@@ -1,0 +1,1011 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gepetto Cuentavueltas de Slot Car - Cronometraje de Carreras Multidispositivo Basado en Cámara</title>
+    <link rel="canonical" href="https://gepetto.club/lapcounter/lapcounterlanding_es.html">
+    <link rel="alternate" hreflang="en" href="https://gepetto.club/lapcounter/lapcounterlanding_en.html">
+    <link rel="alternate" hreflang="pt" href="https://gepetto.club/lapcounter/lapcounterlanding_pt.html">
+    <link rel="alternate" hreflang="es" href="https://gepetto.club/lapcounter/lapcounterlanding_es.html">
+    <link rel="alternate" hreflang="fr" href="https://gepetto.club/lapcounter/lapcounterlanding_fr.html">
+    <link rel="alternate" hreflang="it" href="https://gepetto.club/lapcounter/lapcounterlanding_it.html">
+    <link rel="alternate" hreflang="de" href="https://gepetto.club/lapcounter/lapcounterlanding_de.html">
+    <link rel="alternate" hreflang="x-default" href="https://gepetto.club/lapcounter/lapcounterlanding.html">
+
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-EJY2W0NXGF"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-EJY2W0NXGF');
+      gtag('event', 'website_lapcounter_main_load');
+    </script>
+
+    <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+
+    <style>
+        :root {
+            --primary-color: #e63946;
+            --secondary-color: #1d3557;
+            --accent-color: #a8dadc;
+            --bg-color: #f1faee;
+            --text-color: #1d3557;
+            --light-text: #f1faee;
+            --card-shadow: 0 10px 30px rgba(0,0,0,0.08);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: var(--text-color);
+            background-color: var(--bg-color);
+        }
+
+        header {
+            background: linear-gradient(135deg, var(--secondary-color) 0%, #457b9d 100%);
+            color: var(--light-text);
+            padding: 4rem 2rem;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .header-content {
+            position: relative;
+            z-index: 2;
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        header h1 {
+            font-size: 3.2rem;
+            margin-bottom: 1rem;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        header p.subtitle {
+            font-size: 1.3rem;
+            opacity: 0.95;
+            margin: 0 auto 2rem;
+            line-height: 1.6;
+        }
+
+        .hero-buttons {
+            display: flex;
+            justify-content: center;
+            gap: 1.2rem;
+            flex-wrap: wrap;
+            margin-top: 2rem;
+        }
+
+        .cta-button {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.6rem;
+            background-color: var(--primary-color);
+            color: white;
+            padding: 0.9rem 1.8rem;
+            text-decoration: none;
+            border-radius: 50px;
+            font-weight: bold;
+            font-size: 1.1rem;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            box-shadow: 0 4px 15px rgba(230, 57, 70, 0.4);
+        }
+
+        .cta-button.secondary {
+            background-color: transparent;
+            border: 2px solid var(--accent-color);
+            color: var(--accent-color);
+            box-shadow: none;
+        }
+
+        .cta-button:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 6px 20px rgba(230, 57, 70, 0.6);
+        }
+
+        .cta-button.secondary:hover {
+            background-color: rgba(168, 218, 220, 0.15);
+            box-shadow: 0 6px 20px rgba(168, 218, 220, 0.2);
+        }
+
+        section {
+            padding: 4.5rem 2rem;
+            max-width: 1100px;
+            margin: 0 auto;
+        }
+
+        /* Pillars Banner */
+        .pillars-section {
+            background: white;
+            border-radius: 20px;
+            box-shadow: var(--card-shadow);
+            padding: 2.5rem;
+            margin: -3rem auto 3rem;
+            position: relative;
+            z-index: 10;
+            max-width: 1000px;
+        }
+
+        .pillars-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 2rem;
+            text-align: center;
+        }
+
+        .pillar-item i {
+            font-size: 2.4rem;
+            color: var(--primary-color);
+            margin-bottom: 1rem;
+        }
+
+        .pillar-item h4 {
+            font-size: 1.2rem;
+            color: var(--secondary-color);
+            margin-bottom: 0.5rem;
+        }
+
+        .pillar-item p {
+            font-size: 0.95rem;
+            color: #555;
+        }
+
+        /* Multi-Device Feature Highlight */
+        .highlight-box {
+            background: white;
+            border-radius: 20px;
+            padding: 3rem;
+            box-shadow: var(--card-shadow);
+            margin-bottom: 4rem;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 2.4rem;
+            color: var(--secondary-color);
+            margin-bottom: 1rem;
+        }
+
+        .section-subtitle {
+            text-align: center;
+            color: #666;
+            max-width: 700px;
+            margin: 0 auto 3rem;
+            font-size: 1.1rem;
+        }
+
+        .eco-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 1.5rem;
+            margin-top: 2rem;
+        }
+
+        .eco-card {
+            background: #f8f9fa;
+            border-left: 4px solid var(--primary-color);
+            padding: 1.5rem;
+            border-radius: 12px;
+        }
+
+        .eco-card h4 {
+            color: var(--secondary-color);
+            margin-bottom: 0.5rem;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            font-size: 1.15rem;
+        }
+
+        .eco-card p {
+            font-size: 0.95rem;
+            color: #555;
+        }
+
+        /* Features Grid */
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+
+        .feature-card {
+            background: white;
+            padding: 2rem;
+            border-radius: 15px;
+            box-shadow: var(--card-shadow);
+            text-align: center;
+            transition: transform 0.3s ease;
+        }
+
+        .feature-card:hover {
+            transform: translateY(-8px);
+        }
+
+        .feature-card i {
+            font-size: 2.8rem;
+            color: var(--primary-color);
+            margin-bottom: 1.2rem;
+        }
+
+        .feature-card h3 {
+            margin-bottom: 0.8rem;
+            color: var(--secondary-color);
+        }
+
+        .feature-card p {
+            font-size: 0.95rem;
+            color: #666;
+        }
+
+        /* Platform Downloads Section */
+        .downloads-section {
+            background-color: var(--secondary-color);
+            color: white;
+            border-radius: 30px;
+            padding: 4rem 2rem;
+            text-align: center;
+            margin: 4rem auto;
+        }
+
+        .downloads-section h2 {
+            font-size: 2.5rem;
+            color: var(--accent-color);
+            margin-bottom: 1rem;
+        }
+
+        .downloads-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+            text-align: left;
+        }
+
+        .download-card {
+            background: rgba(255, 255, 255, 0.08);
+            border: 1px solid rgba(255, 255, 255, 0.15);
+            border-radius: 20px;
+            padding: 2rem;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        .download-card h3 {
+            color: white;
+            font-size: 1.4rem;
+            margin-bottom: 0.8rem;
+            display: flex;
+            align-items: center;
+            gap: 0.6rem;
+        }
+
+        .download-card p {
+            color: #d0d8e2;
+            font-size: 0.95rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .download-btn-group {
+            display: flex;
+            flex-direction: column;
+            gap: 0.8rem;
+        }
+
+        .btn-download {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.5rem;
+            padding: 0.8rem 1.2rem;
+            border-radius: 10px;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 0.95rem;
+            transition: background 0.3s ease;
+        }
+
+        .btn-android {
+            background-color: #2a9d8f;
+            color: white;
+        }
+
+        .btn-android:hover {
+            background-color: #218378;
+        }
+
+        .btn-mac {
+            background-color: #e63946;
+            color: white;
+        }
+
+        .btn-mac:hover {
+            background-color: #c92a37;
+        }
+
+        .btn-windows {
+            background-color: #457b9d;
+            color: white;
+        }
+
+        .btn-windows:hover {
+            background-color: #376582;
+        }
+
+        .btn-web {
+            background-color: #e9c46a;
+            color: #1d3557;
+        }
+
+        .btn-web:hover {
+            background-color: #d4af54;
+        }
+
+        /* Screenshots Carousel */
+        .screenshots-section {
+            background-color: #1d3557;
+            color: white;
+            text-align: center;
+            padding: 4rem 1rem;
+            border-radius: 25px;
+            margin-bottom: 4rem;
+        }
+
+        .screenshots-section h2 {
+            margin-bottom: 2rem;
+            color: var(--accent-color);
+            font-size: 2.2rem;
+        }
+
+        .screenshot-container {
+            display: flex;
+            overflow-x: auto;
+            gap: 1.5rem;
+            padding: 1.5rem;
+            scrollbar-width: thin;
+        }
+
+        .screenshot-container img {
+            height: 440px;
+            border-radius: 15px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.5);
+            flex-shrink: 0;
+        }
+
+        /* How it works */
+        .how-it-works {
+            background-color: #fff;
+            border-radius: 20px;
+            padding: 3rem;
+            box-shadow: var(--card-shadow);
+        }
+
+        .step {
+            display: flex;
+            align-items: center;
+            margin-bottom: 3rem;
+        }
+
+        .step:last-child {
+            margin-bottom: 0;
+        }
+
+        .step:nth-child(even) {
+            flex-direction: row-reverse;
+        }
+
+        .step-content {
+            flex: 1;
+            padding: 0 2rem;
+        }
+
+        .step-image {
+            flex: 1;
+            text-align: center;
+        }
+
+        .step-image img {
+            max-width: 100%;
+            border-radius: 12px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+        }
+
+        .step-number {
+            background-color: var(--primary-color);
+            color: white;
+            width: 38px;
+            height: 38px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            margin-bottom: 1rem;
+        }
+
+        footer {
+            background-color: var(--secondary-color);
+            color: white;
+            padding: 3rem 2rem;
+            text-align: center;
+            margin-top: 4rem;
+        }
+
+        .footer-links {
+            margin-bottom: 1.5rem;
+        }
+
+        .footer-links a {
+            color: var(--accent-color);
+            margin: 0 1rem;
+            text-decoration: none;
+        }
+
+        /* Race Director Showcase Section */
+        .race-director-section {
+            background: linear-gradient(180deg, #ffffff 0%, #edf2f7 100%);
+            border-radius: 25px;
+            padding: 4rem 2rem;
+            box-shadow: var(--card-shadow);
+            margin: 4rem auto;
+            border: 1px solid rgba(29, 53, 87, 0.08);
+        }
+
+        .rd-header {
+            text-align: center;
+            margin-bottom: 2.5rem;
+        }
+
+        .rd-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            background: #2a9d8f;
+            color: white;
+            padding: 0.4rem 1.2rem;
+            border-radius: 30px;
+            font-weight: 700;
+            text-transform: uppercase;
+            font-size: 0.85rem;
+            letter-spacing: 1px;
+            margin-bottom: 1rem;
+        }
+
+        .rd-icon {
+            width: 80px;
+            height: 80px;
+            border-radius: 18px;
+            box-shadow: 0 6px 16px rgba(0,0,0,0.15);
+            margin-bottom: 1rem;
+        }
+
+        .rd-inline-icon {
+            width: 22px;
+            height: 22px;
+            vertical-align: middle;
+            display: inline-block;
+            flex-shrink: 0;
+            border-radius: 4px;
+        }
+
+        .rd-hero-image-wrap {
+            max-width: 960px;
+            margin: 0 auto 3rem;
+            text-align: center;
+        }
+
+        .rd-hero-image-wrap img {
+            width: 100%;
+            height: auto;
+            border-radius: 16px;
+            box-shadow: 0 15px 35px rgba(29, 53, 87, 0.2);
+            border: 3px solid white;
+        }
+
+        .rd-hero-caption {
+            font-size: 0.95rem;
+            color: #555;
+            margin-top: 0.8rem;
+            font-style: italic;
+        }
+
+        .rd-features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 1.8rem;
+            margin-bottom: 3.5rem;
+        }
+
+        .rd-feature-card {
+            background: white;
+            padding: 1.8rem;
+            border-radius: 16px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+            border-top: 4px solid #2a9d8f;
+            transition: transform 0.3s ease;
+        }
+
+        .rd-feature-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .rd-feature-card i {
+            font-size: 2.2rem;
+            color: #2a9d8f;
+            margin-bottom: 1rem;
+        }
+
+        .rd-feature-card h3 {
+            color: var(--secondary-color);
+            font-size: 1.25rem;
+            margin-bottom: 0.6rem;
+        }
+
+        .rd-feature-card p {
+            font-size: 0.92rem;
+            color: #555;
+            line-height: 1.55;
+        }
+
+        /* Landscape Gallery */
+        .rd-gallery-title {
+            text-align: center;
+            font-size: 1.8rem;
+            color: var(--secondary-color);
+            margin-bottom: 1.5rem;
+        }
+
+        .rd-gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 1.5rem;
+            margin-bottom: 3.5rem;
+        }
+
+        .rd-gallery-item {
+            background: white;
+            padding: 1rem;
+            border-radius: 16px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.06);
+            text-align: center;
+        }
+
+        .rd-gallery-item img {
+            width: 100%;
+            height: auto;
+            border-radius: 10px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        }
+
+        .rd-gallery-item p {
+            font-size: 0.9rem;
+            color: #555;
+            margin-top: 0.7rem;
+            font-weight: 600;
+        }
+
+        /* Race Director Downloads Box */
+        .rd-downloads-box {
+            background: var(--secondary-color);
+            color: white;
+            border-radius: 20px;
+            padding: 2.5rem 2rem;
+            text-align: center;
+        }
+
+        .rd-downloads-box h3 {
+            font-size: 1.8rem;
+            color: var(--accent-color);
+            margin-bottom: 0.5rem;
+        }
+
+        .rd-downloads-box p.rd-downloads-sub {
+            color: #d0d8e2;
+            font-size: 0.95rem;
+            max-width: 600px;
+            margin: 0 auto 2rem;
+        }
+
+        .rd-downloads-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+            gap: 1.5rem;
+            text-align: left;
+        }
+
+        .rd-download-card {
+            background: rgba(255, 255, 255, 0.08);
+            border: 1px solid rgba(255, 255, 255, 0.15);
+            border-radius: 16px;
+            padding: 1.5rem;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        .rd-download-card h4 {
+            color: white;
+            font-size: 1.2rem;
+            margin-bottom: 0.5rem;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .rd-download-card p {
+            color: #d0d8e2;
+            font-size: 0.88rem;
+            margin-bottom: 1.2rem;
+        }
+
+        @media (max-width: 768px) {
+            header h1 {
+                font-size: 2.3rem;
+            }
+
+            .step {
+                flex-direction: column !important;
+                text-align: center;
+            }
+
+            .step-content {
+                padding: 1.5rem 0;
+            }
+
+            .pillars-section {
+                padding: 1.5rem;
+            }
+
+            .rd-gallery-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="header-content">
+            <img src="icon.png" alt="Icono Cuentavueltas Gepetto" style="width: 110px; border-radius: 22px; margin-bottom: 1.2rem; box-shadow: 0 10px 20px rgba(0,0,0,0.3);">
+            <div>
+                <span style="display: inline-flex; align-items: center; gap: 0.5rem; background: var(--primary-color); color: white; padding: 0.5rem 1.4rem; border-radius: 30px; font-weight: 800; text-transform: uppercase; font-size: 0.95rem; letter-spacing: 1.5px; margin-bottom: 1rem; box-shadow: 0 4px 15px rgba(230, 57, 70, 0.5);">
+                    <i class="fas fa-bolt"></i> 100% Plug-and-Play
+                </span>
+            </div>
+            <h1>Gepetto Cuentavueltas de Slot Car</h1>
+            <p class="subtitle"><strong>Cronometraje de carreras por cámara plug-and-play para cualquier pista.</strong> Transforma tus teléfonos, tabletas y ordenadores en un centro de control multidispositivo—fácil de configurar y sin cableado complicado.</p>
+            <div class="hero-buttons">
+                <a href="#downloads" class="cta-button" onclick="if(typeof gtag === 'function') { gtag('event', 'website_lapcounter_hero_click_downloads'); }"><i class="fas fa-download"></i> Descargar Cuentavueltas</a>
+                <a href="#race-director" class="cta-button secondary" onclick="if(typeof gtag === 'function') { gtag('event', 'website_lapcounter_hero_click_race_director'); }"><img src="rd_icon.png" alt="" class="rd-inline-icon" width="22" height="22"> Compañero: Race Director</a>
+                <a href="#multi-device" class="cta-button secondary" onclick="if(typeof gtag === 'function') { gtag('event', 'website_lapcounter_hero_click_how_it_works'); }"><i class="fas fa-network-wired"></i> Cómo Funciona</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Privacy & Local Infrastructure Banner -->
+    <div class="pillars-section">
+        <div class="pillars-grid">
+            <div class="pillar-item">
+                <i class="fas fa-plug"></i>
+                <h4>Simplicidad Plug-and-Play</h4>
+                <p>Sin registros ni creación de cuentas, y sin cableado complejo. La configuración es rápida—instala y empieza a correr inmediatamente.</p>
+            </div>
+            <div class="pillar-item">
+                <i class="fas fa-server"></i>
+                <h4>Sin Servidor Externo</h4>
+                <p>La comunicación entre dispositivos funciona 100% en tu red Wi-Fi local. Tus datos de carrera nunca salen de tu sala.</p>
+            </div>
+            <div class="pillar-item">
+                <i class="fas fa-link-slash"></i>
+                <h4>Funciona 100% Offline</h4>
+                <p>Funciona perfectamente incluso sin conexión a internet—ideal para garajes o circuitos remotos.</p>
+            </div>
+        </div>
+    </div>
+
+    <section id="multi-device">
+        <h2 class="section-title">La Diferencia del Sistema Multidispositivo</h2>
+        <p class="section-subtitle">¿Por qué amontonarse alrededor de un único teléfono suspendido sobre la pista? El Cuentavueltas Gepetto distribuye las funciones de la carrera por tu red local para que todos tengan la vista perfecta.</p>
+
+        <div class="highlight-box">
+            <h3 style="color: var(--secondary-color); font-size: 1.6rem; margin-bottom: 1.5rem; text-align: center;"><i class="fas fa-sitemap" style="color: var(--primary-color);"></i> Funciones en el Ecosistema Multidispositivo</h3>
+            <div class="eco-grid">
+                <div class="eco-card">
+                    <h4><i class="fas fa-camera"></i> Cámara Sobre la Pista</h4>
+                    <p>Usa un teléfono suspendido sobre la línea de meta o conecta una cámara USB directamente a tu ordenador. Funciona como un sensor óptico de alta velocidad.</p>
+                </div>
+                <div class="eco-card">
+                    <h4><i class="fas fa-user-cog"></i> Panel del Comisario de Carrera</h4>
+                    <p>Sostén un segundo teléfono o tableta en la mano para gestionar mangas, añadir/quitar pilotos, iniciar carreras y aplicar penalizaciones.</p>
+                </div>
+                <div class="eco-card">
+                    <h4><i class="fas fa-tachometer-alt"></i> Pantallas Individuales del Piloto</h4>
+                    <p>Coloca tabletas o teléfonos en el puesto de cada piloto para ver tiempos por vuelta en tiempo real, diferencia con el líder y mejor vuelta.</p>
+                </div>
+                <div class="eco-card">
+                    <h4><i class="fas fa-tv"></i> Marcador TV del Estadio</h4>
+                    <p>Conecta una Smart TV, PC o tableta para mostrar la clasificación en vivo y tiempos a los espectadores.</p>
+                </div>
+                <div class="eco-card" style="border-left-color: #2a9d8f;">
+                    <h4><img src="rd_icon.png" alt="" class="rd-inline-icon" width="22" height="22"> Operaciones Race Director</h4>
+                    <p>Conecta la app compañera Gepetto Race Director para transformar la cámara de Lap Counter en sensor óptico para campeonatos de clubes, rotaciones de 1 a 8 carriles, múltiples pistas y puntuación permanente.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="features">
+        <h2 class="section-title">Construido para Precisión y Comodidad</h2>
+        <p class="section-subtitle">Visión por ordenador avanzada combinada con herramientas intuitivas de gestión de carreras.</p>
+
+        <div class="features-grid">
+            <div class="feature-card">
+                <i class="fas fa-stopwatch"></i>
+                <h3>Precisión de Alta Velocidad</h3>
+                <p>La precisión del cronometraje se adapta a la tasa de fotogramas de la cámara—desde un mínimo de <strong>1/30 de segundo</strong> en teléfonos estándar, <strong>1/60 de segundo</strong> en teléfonos modernos, hasta <strong>1/150 de segundo</strong> con cámaras USB avanzadas en el ordenador.</p>
+            </div>
+            <div class="feature-card">
+                <i class="fas fa-eye"></i>
+                <h3>Visión Óptica de Línea de Base</h3>
+                <p>La diferenciación de imagen avanzada compara fotogramas en tiempo real con una foto de línea de base del circuito. Elimina falsas vueltas por sombras—fácil de configurar sin requerir hardware propietario y complejo.</p>
+            </div>
+            <div class="feature-card">
+                <i class="fas fa-network-wired"></i>
+                <h3>Sincronización en Red Local</h3>
+                <p>Comunicación instantánea punto a punto mediante WebSockets y Google Quick Share. Cero latencia entre todos los dispositivos conectados.</p>
+            </div>
+            <div class="feature-card">
+                <i class="fas fa-bullhorn"></i>
+                <h3>Anuncios de Vuelta por Voz</h3>
+                <p>Escucha tiempos por vuelta y cambios de líder anunciados en voz alta en tiempo real para mantener la atención en la pista.</p>
+            </div>
+            <div class="feature-card">
+                <i class="fas fa-flag-checkered"></i>
+                <h3>Campeonato y Mangas</h3>
+                <p>Funciones completas de gestión: rotación de pilotos por carril, puntuación de mangas, clasificación general e historial de sesiones.</p>
+            </div>
+            <div class="feature-card">
+                <i class="fas fa-power-off"></i>
+                <h3>Control Inteligente de Energía de la Pista</h3>
+                <p>Tome el control total de sus carreras con la integración de interruptores inteligentes. Encienda automáticamente la energía de la pista al comienzo de una carrera y corte la energía al final de una manga o durante las pausas.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Dedicated Race Director Companion Section -->
+    <section id="race-director" class="race-director-section">
+        <div class="rd-header">
+            <div>
+                <img src="rd_icon.png" alt="Icono Gepetto Race Director" class="rd-icon">
+            </div>
+            <div>
+                <span class="rd-badge"><i class="fas fa-flag-checkered"></i> App Compañera para Grandes Clubes</span>
+            </div>
+            <h2 class="section-title" style="margin-bottom: 0.5rem;">Gepetto Race Director</h2>
+            <h3 style="font-size: 1.35rem; color: #2a9d8f; font-weight: 600; margin-bottom: 1rem;">Gestión Avanzada de Clubes y Campeonatos</h3>
+            <p class="section-subtitle" style="margin-bottom: 2rem;">La aplicación compañera oficial diseñada para clubes de slot car, campeonatos con múltiples pruebas y circuitos multipista. Se conecta de forma inalámbrica por Wi-Fi local sin cableado de pista al sensor de cámara de Lap Counter.</p>
+        </div>
+
+        <div class="rd-hero-image-wrap">
+            <img src="rd_tablet_landscape_activerace.png" alt="Panel de Carrera Activa de Gepetto Race Director en Tableta">
+            <p class="rd-hero-caption">Panel de Carrera Multicarril Activa en Tableta — Gestión de carreras en tiempo real con rotación de mangas, intervalos de tiempo y posiciones.</p>
+        </div>
+
+        <div class="rd-features-grid">
+            <div class="rd-feature-card">
+                <i class="fas fa-trophy"></i>
+                <h3>Campeonatos y Ligas Multievento</h3>
+                <p>Organiza calendarios de club completos a lo largo de varias jornadas. Tablas de puntos configurables, reglas de descarte, clasificaciones por equipos y puntuación general.</p>
+            </div>
+            <div class="rd-feature-card">
+                <i class="fas fa-road"></i>
+                <h3>Múltiples Pistas y Diseñador</h3>
+                <p>Gestiona múltiples pistas y trazados en un único sistema. Soporta de 1 a 8 carriles por pista con colores, longitudes y tramos totalmente personalizables.</p>
+            </div>
+            <div class="rd-feature-card">
+                <i class="fas fa-sync-alt"></i>
+                <h3>Rotaciones de Torneo Maestras</h3>
+                <p>Sistemas de rotación profesionales: European Round Robin, Round Robin clásico y equilibrado, sesiones de clasificación y mangas individuales con descansos uniformes.</p>
+            </div>
+            <div class="rd-feature-card">
+                <i class="fas fa-database"></i>
+                <h3>Copia de Seguridad y Archivo</h3>
+                <p>Base de datos local permanente con funciones completas de copia de seguridad y restauración. Historial detallado vuelta a vuelta, regularidad y exportación a PDF, Excel (.xlsx) y CSV.</p>
+            </div>
+            <div class="rd-feature-card">
+                <i class="fas fa-users"></i>
+                <h3>Perfiles de Pilotos y Equipos</h3>
+                <p>Base de datos completa con avatares, estadísticas y trayectoria deportiva. Alineaciones de equipos para pruebas de resistencia por relevos y copas de clubes.</p>
+            </div>
+            <div class="rd-feature-card">
+                <i class="fas fa-wifi"></i>
+                <h3>Enlace de Sensores Inalámbrico</h3>
+                <p>Cero cableado físico de pista. Race Director se conecta automáticamente por Wi-Fi local (WebSockets) a la cámara de Lap Counter, convirtiéndola en un sensor óptico de precisión.</p>
+            </div>
+        </div>
+
+        <!-- Landscape Screenshots Showcase -->
+        <h3 class="rd-gallery-title">Race Director en Acción</h3>
+        <div class="rd-gallery-grid">
+            <div class="rd-gallery-item">
+                <img src="rd_tablet_landscape_activerace.png" alt="Panel de Carrera Activa en Tableta Horizontal">
+                <p>Panel de Carrera Multicarril Activa</p>
+            </div>
+            <div class="rd-gallery-item">
+                <img src="rd_chromebook_landscape_menu.png" alt="Centro de Control de Club en Escritorio/Chromebook">
+                <p>Centro de Control del Club y Campeonatos</p>
+            </div>
+            <div class="rd-gallery-item">
+                <img src="rd_tablet_landscape_singlerace.png" alt="Cronometraje de Entrenamientos y Carrera Individual">
+                <p>Carrera Individual y Entrenamientos</p>
+            </div>
+            <div class="rd-gallery-item">
+                <img src="rd_phone_landscape_singlelane.png" alt="Telemetría de Piloto en Teléfono Horizontal">
+                <p>Telemetría de Piloto e Intervalos</p>
+            </div>
+        </div>
+
+        <!-- Race Director Native Downloads -->
+        <div class="rd-downloads-box">
+            <h3>Obtener Gepetto Race Director</h3>
+            <p class="rd-downloads-sub">Instala la app nativa en tus dispositivos. Funciona perfectamente en coordinación con tu cámara de Lap Counter.</p>
+
+            <div class="rd-downloads-grid">
+                <!-- Android -->
+                <div class="rd-download-card">
+                    <div>
+                        <h4><i class="fab fa-android" style="color: #2a9d8f;"></i> App Android</h4>
+                        <p>Dirección completa de carrera, configuración de torneos y telemetría en tabletas y teléfonos Android.</p>
+                    </div>
+                    <div>
+                        <a href="https://play.google.com/store/apps/details?id=club.gepetto.racedirector" class="btn-download btn-android" onclick="if(typeof gtag === 'function') { gtag('event', 'website_racedirector_download_android'); }"><i class="fab fa-google-play"></i> Conseguir en Google Play</a>
+                    </div>
+                </div>
+
+                <!-- macOS -->
+                <div class="rd-download-card">
+                    <div>
+                        <h4><i class="fab fa-apple" style="color: #e63946;"></i> macOS (Escritorio)</h4>
+                        <p>App nativa para macOS con servidor de club integrado y suite completa de campeonatos.</p>
+                    </div>
+                    <div style="display: flex; flex-direction: column; gap: 0.6rem;">
+                        <a href="https://gepetto.club/racedirector/gepetto-race-director-m1.dmg" class="btn-download btn-mac" onclick="if(typeof gtag === 'function') { gtag('event', 'website_racedirector_download_mac_m1'); }"><i class="fab fa-apple"></i> macOS (Apple Silicon)</a>
+                        <a href="https://gepetto.club/racedirector/gepetto-race-director-intel.dmg" class="btn-download btn-mac" onclick="if(typeof gtag === 'function') { gtag('event', 'website_racedirector_download_mac_intel'); }"><i class="fab fa-apple"></i> macOS (Intel)</a>
+                    </div>
+                </div>
+
+                <!-- Windows -->
+                <div class="rd-download-card">
+                    <div>
+                        <h4><i class="fab fa-windows" style="color: #457b9d;"></i> Windows (Escritorio)</h4>
+                        <p>Instalador nativo de Windows para dirección de carreras en pantalla grande y cronometraje multicarril.</p>
+                    </div>
+                    <div>
+                        <a href="https://gepetto.club/racedirector/gepetto-race-director.msi" class="btn-download btn-windows" onclick="if(typeof gtag === 'function') { gtag('event', 'website_racedirector_download_windows'); }"><i class="fab fa-windows"></i> Windows (.msi)</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="downloads" class="downloads-section">
+        <h2>Descargar Gepetto Cuentavueltas</h2>
+        <p style="max-width: 650px; margin: 0 auto; color: #d0d8e2;">Descarga la aplicación de cronometraje de carreras por cámara para tus dispositivos o abre el visor web de espectadores directamente.</p>
+
+        <div class="downloads-grid">
+            <!-- Android -->
+            <div class="download-card">
+                <div>
+                    <h3><i class="fab fa-android" style="color: #2a9d8f;"></i> App Android</h3>
+                    <p>Conteo por cámara, controles de comisario y marcadores en cualquier teléfono, tableta o TV Android.</p>
+                </div>
+                <div class="download-btn-group">
+                    <a href="https://play.google.com/store/apps/details?id=com.valdetaro.slocarlapcounter" class="btn-download btn-android" onclick="if(typeof gtag === 'function') { gtag('event', 'website_lapcounter_download_android'); }"><i class="fab fa-google-play"></i> Conseguir en Google Play</a>
+                </div>
+            </div>
+
+            <!-- Desktop -->
+            <div class="download-card">
+                <div>
+                    <h3><i class="fas fa-desktop" style="color: #e63946;"></i> Desktop (macOS & Windows)</h3>
+                    <p>App de escritorio nativa de alto rendimiento. Conecta una cámara USB al ordenador o conéctate por Wi-Fi al teléfono con cámara.</p>
+                </div>
+                <div class="download-btn-group">
+                    <a href="https://gepetto.club/lapcounter/gepettolapcounter-m1.dmg" class="btn-download btn-mac" onclick="if(typeof gtag === 'function') { gtag('event', 'website_lapcounter_download_mac_m1'); }"><i class="fab fa-apple"></i> macOS (Apple Silicon)</a>
+                    <a href="https://gepetto.club/lapcounter/gepettolapcounter-intel.dmg" class="btn-download btn-mac" onclick="if(typeof gtag === 'function') { gtag('event', 'website_lapcounter_download_mac_intel'); }"><i class="fab fa-apple"></i> macOS (Intel)</a>
+                    <a href="https://gepetto.club/lapcounter/gepettolapcounter.msi" class="btn-download btn-windows" onclick="if(typeof gtag === 'function') { gtag('event', 'website_lapcounter_download_windows'); }"><i class="fab fa-windows"></i> Windows (.msi)</a>
+                </div>
+            </div>
+
+            <!-- Web Viewer -->
+            <div class="download-card">
+                <div>
+                    <h3><i class="fas fa-globe" style="color: #e9c46a;"></i> Visor Web</h3>
+                    <p>Marcador de espectadores instantáneo en Safari o Firefox. Conéctate a tu servidor de cámara local sin instalación.</p>
+                </div>
+                <div class="download-btn-group">
+                    <a href="http://lapcounter.gepetto.club/lapcounter/gepettolapcounter.html" class="btn-download btn-web" onclick="if(typeof gtag === 'function') { gtag('event', 'website_lapcounter_launch_web'); }"><i class="fas fa-external-link-alt"></i> Abrir Visor Web</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="screenshots" class="screenshots-section">
+        <h2>La Experiencia de Carrera</h2>
+        <div class="screenshot-container">
+            <img src="cameraPortrait.jpg" alt="Configuración de Cámara Superior">
+            <img src="topScreenPortrait.png" alt="Clasificación Principal">
+            <img src="managerPortrait.png" alt="Controles del Comisario de Carrera">
+            <img src="driverPortrait.png" alt="Pantalla de Telemetría del Piloto">
+            <img src="RaceResulsPortraitLight.png" alt="Resultados Detallados">
+            <img src="AndroidTvMain.png" alt="Marcador para TV">
+            <img src="AndroidTvBillboard.png" alt="Panel de Clasificación en Pantalla Grande">
+        </div>
+    </section>
+
+    <section id="how-it-works">
+        <h2 class="section-title">Configuración Plug-and-Play</h2>
+        <p class="section-subtitle">Configurar tu sistema de cronometraje es rápido y sencillo—prepara tu pista en 3 sencillos pasos sin cableado complicado.</p>
+
+        <div class="how-it-works">
+            <div class="step">
+                <div class="step-content">
+                    <div class="step-number">1</div>
+                    <h3>Posiciona la Cámara</h3>
+                    <p>Monta un teléfono o conecta una cámara USB al ordenador sobre la línea de meta. Define las casillas de detección de carril en la app.</p>
+                </div>
+                <div class="step-image">
+                    <img src="cameraPortrait.jpg" alt="Configuración de la Cámara">
+                </div>
+            </div>
+
+            <div class="step">
+                <div class="step-content">
+                    <div class="step-number">2</div>
+                    <h3>Conecta tus Dispositivos Locales</h3>
+                    <p>Abre el panel del Comisario de Carrera en un segundo teléfono o abre el visor Web/TV en tu red Wi-Fi. Los dispositivos se descubren automáticamente.</p>
+                    <p style="margin-top: 0.8rem; font-size: 0.9rem; color: #2a9d8f;"><strong>¿Campeonato de Club?</strong> Inicia <a href="#race-director" style="color: #2a9d8f; text-decoration: underline; font-weight: 600;">Gepetto Race Director</a> en PC, tableta o teléfono para gestionar rotaciones de torneo, múltiples pistas y puntuación de campeonato con la misma cámara.</p>
+                </div>
+                <div class="step-image">
+                    <img src="managerPortrait.png" alt="Conexión Local de Dispositivos">
+                </div>
+            </div>
+
+            <div class="step">
+                <div class="step-content">
+                    <div class="step-number">3</div>
+                    <h3>Empieza a Correr</h3>
+                    <p>Establece el límite de vueltas de la manga, asigna pilotos y deja que el Cuentavueltas Gepetto se encargue del tiempo, puntuación y anuncios por voz.</p>
+                </div>
+                <div class="step-image">
+                    <img src="AndroidTvBillboard.png" alt="Cronometraje en Tiempo Real">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-links">
+            <a href="../gepetto_es.html">Inicio Gepetto's Club</a>
+            <a href="#features">Características</a>
+            <a href="#race-director">Race Director</a>
+            <a href="#downloads">Descargas</a>
+            <a href="../privacypolicy.html">Política de Privacidad</a>
+        </div>
+        <p>&copy; 2026 Gepetto's Club Workshop. Creado con pasión para entusiastas del slot.</p>
+    </footer>
+</body>
+</html>

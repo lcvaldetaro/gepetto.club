@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contagiri Slot Car - Sistema Professionale di Cronometraggio</title>
+    <link rel="canonical" href="https://gepetto.club/lapcounter_it.html">
+    <link rel="alternate" hreflang="en" href="https://gepetto.club/lapcounter_en.html">
+    <link rel="alternate" hreflang="pt" href="https://gepetto.club/lapcounter_pt.html">
+    <link rel="alternate" hreflang="es" href="https://gepetto.club/lapcounter_es.html">
+    <link rel="alternate" hreflang="fr" href="https://gepetto.club/lapcounter_fr.html">
+    <link rel="alternate" hreflang="it" href="https://gepetto.club/lapcounter_it.html">
+    <link rel="alternate" hreflang="de" href="https://gepetto.club/lapcounter_de.html">
+    <link rel="alternate" hreflang="x-default" href="https://gepetto.club/lapcounter.html">
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+
+    <style>
+        :root {
+            --primary-color: #e63946;
+            --secondary-color: #1d3557;
+            --accent-color: #a8dadc;
+            --bg-color: #f1faee;
+            --text-color: #1d3557;
+            --light-text: #f1faee;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: var(--text-color);
+            background-color: var(--bg-color);
+        }
+
+        header {
+            background: linear-gradient(135deg, var(--secondary-color) 0%, #457b9d 100%);
+            color: var(--light-text);
+            padding: 4rem 2rem;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .header-content {
+            position: relative;
+            z-index: 2;
+        }
+
+        header h1 {
+            font-size: 3.5rem;
+            margin-bottom: 1rem;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        header p {
+            font-size: 1.25rem;
+            opacity: 0.9;
+            max-width: 800px;
+            margin: 0 auto 2rem;
+        }
+
+        .cta-button {
+            display: inline-block;
+            background-color: var(--primary-color);
+            color: white;
+            padding: 1rem 2rem;
+            text-decoration: none;
+            border-radius: 50px;
+            font-weight: bold;
+            font-size: 1.2rem;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            box-shadow: 0 4px 15px rgba(230, 57, 70, 0.4);
+        }
+
+        .cta-button:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 6px 20px rgba(230, 57, 70, 0.6);
+        }
+
+        section {
+            padding: 5rem 2rem;
+            max-width: 1100px;
+            margin: 0 auto;
+        }
+
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+
+        .feature-card {
+            background: white;
+            padding: 2rem;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+            text-align: center;
+            transition: transform 0.3s ease;
+        }
+
+        .feature-card:hover {
+            transform: translateY(-10px);
+        }
+
+        .feature-card i {
+            font-size: 3rem;
+            color: var(--primary-color);
+            margin-bottom: 1.5rem;
+        }
+
+        .feature-card h3 {
+            margin-bottom: 1rem;
+            color: var(--secondary-color);
+        }
+
+        .how-it-works {
+            background-color: #fff;
+            border-radius: 20px;
+            padding: 3rem;
+            margin-top: 2rem;
+        }
+
+        .step {
+            display: flex;
+            align-items: center;
+            margin-bottom: 3rem;
+        }
+
+        .step:nth-child(even) {
+            flex-direction: row-reverse;
+        }
+
+        .step-content {
+            flex: 1;
+            padding: 0 2rem;
+        }
+
+        .step-image {
+            flex: 1;
+            text-align: center;
+        }
+
+        .step-image img {
+            max-width: 100%;
+            border-radius: 10px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+        }
+
+        .step-number {
+            background-color: var(--primary-color);
+            color: white;
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            margin-bottom: 1rem;
+        }
+
+        .screenshots {
+            background-color: var(--secondary-color);
+            color: white;
+            text-align: center;
+            max-width: 100%;
+        }
+
+        .screenshots h2 {
+            margin-bottom: 3rem;
+            color: var(--accent-color);
+        }
+
+        .screenshot-container {
+            display: flex;
+            overflow-x: auto;
+            gap: 2rem;
+            padding: 2rem;
+            scrollbar-width: thin;
+        }
+
+        .screenshot-container img {
+            height: 500px;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+        }
+
+        footer {
+            background-color: var(--secondary-color);
+            color: white;
+            padding: 3rem 2rem;
+            text-align: center;
+        }
+
+        .footer-links {
+            margin-bottom: 2rem;
+        }
+
+        .footer-links a {
+            color: var(--accent-color);
+            margin: 0 1rem;
+            text-decoration: none;
+        }
+
+        @media (max-width: 768px) {
+            .step {
+                flex-direction: column !important;
+                text-align: center;
+            }
+
+            .step-content {
+                padding: 2rem 0;
+            }
+
+            header h1 {
+                font-size: 2.5rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="header-content">
+            <img src="icon.png" alt="Icona App" style="width: 120px; border-radius: 25px; margin-bottom: 2rem; box-shadow: 0 10px 20px rgba(0,0,0,0.3);">
+            <h1>Contagiri Slot Car</h1>
+            <p>Trasforma i tuoi dispositivi Android in un sistema professionale di cronometraggio e punteggio per le gare. Non è richiesto alcun hardware extra: bastano la fotocamera del tuo telefono e la passione per le corse.</p>
+            <a href = "https://play.google.com/store/apps/details?id=com.valdetaro.slocarlapcounter" class="cta-button">Scarica su Google Play</a>
+        </div>
+    </header>
+
+    <section id="features">
+        <h2 style="text-align: center; margin-bottom: 3rem; font-size: 2.5rem;">Caratteristiche Professionali</h2>
+        <div class="features-grid">
+            <div class="feature-card">
+                <i class="fas fa-camera"></i>
+                <h3>Rilevamento di Precisione</h3>
+                <p>La visione artificiale avanzata rileva le auto al passaggio con una precisione di 1/30 di secondo. Non sono necessari sensori a infrarossi o piste speciali.</p>
+            </div>
+            <div class="feature-card">
+                <i class="fas fa-network-wired"></i>
+                <h3>Sincronizzazione Multi-Dispositivo</h3>
+                <p>Distribuisci i componenti su più telefoni utilizzando Google Quick Share per una vera esperienza a bordo pista.</p>
+            </div>
+            <div class="feature-card">
+                <i class="fas fa-tv"></i>
+                <h3>Display Tabellone</h3>
+                <p>Trasmetti classifiche e risultati in tempo reale su qualsiasi Android TV o tablet di grandi dimensioni per la massima atmosfera di gara.</p>
+            </div>
+            <div class="feature-card">
+                <i class="fas fa-bullhorn"></i>
+                <h3>Annunci Vocali</h3>
+                <p>Ascolta i tuoi tempi sul giro annunciati dal vivo, permettendoti di concentrarti interamente sulla curva successiva.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="screenshots" class="screenshots" style="background-color: #1d3557; color: white; padding: 5rem 0;">
+        <h2>L'Esperienza</h2>
+        <div class="screenshot-container">
+            <img src="cameraPortrait.jpg" alt="Vista Telecamera">
+            <img src="topScreenPortrait.png" alt="Dashboard Principale">
+            <img src="managerPortrait.png" alt="Gestore Gara">
+            <img src="driverPortrait.png" alt="Vista Pilota">
+            <img src="RaceResulsPortraitLight.png" alt="Risultati Gara">
+            <img src="AndroidTvMain.png" alt="Interfaccia Android TV">
+        </div>
+    </section>
+
+    <section id="how-it-works">
+        <h2 style="text-align: center; margin-bottom: 4rem; font-size: 2.5rem;">Configurazione Semplice</h2>
+
+        <div class="how-it-works">
+            <div class="step">
+                <div class="step-content">
+                    <div class="step-number">1</div>
+                    <h3>Posiziona la Telecamera</h3>
+                    <p>Posiziona il tuo telefono su un ponte che sovrasta la linea di partenza/arrivo. L'app usa la telecamera per "vedere" le tue auto che tagliano il traguardo.</p>
+                </div>
+                <div class="step-image">
+                    <img src="cameraPortrait.jpg" alt="Configurazione">
+                </div>
+            </div>
+
+            <div class="step">
+                <div class="step-content">
+                    <div class="step-number">2</div>
+                    <h3>Connetti la Squadra</h3>
+                    <p>Apri l'app Commissario su un altro telefono per gestire la gara, o dai ai piloti i propri schermi per monitorare le prestazioni personali.</p>
+                </div>
+                <div class="step-image">
+                    <img src="managerPortrait.png" alt="Multi-dispositivo">
+                </div>
+            </div>
+
+            <div class="step">
+                <div class="step-content">
+                    <div class="step-number">3</div>
+                    <h3>Inizia a Gareggiare</h3>
+                    <p>Gestisci le manche, mescola i piloti e lascia che l'app si occupi dei calcoli. Tutti i risultati vengono salvati per stabilire chi è il migliore!</p>
+                </div>
+                <div class="step-image">
+                    <img src="AndroidTvBillboard.png" alt="Risultati">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-links">
+            <a href="#features">Caratteristiche</a>
+            <a href="#how-it-works">Come Funziona</a>
+            <a href="privacypolicy.html">Informativa sulla Privacy</a>
+            <a href="http://lapcounter.gepetto.club/lapcounter/gepettolapcounter.html">versione web del contagiri</a>
+            <a href="#">Supporto</a>
+        </div>
+        <p>&copy; 2026 Officina di Gepetto. Costruito con passione per gli appassionati di slot car.</p>
+    </footer>
+</body>
+</html>
