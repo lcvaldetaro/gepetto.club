@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Lap Counter Web Viewer</title>
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-EJY2W0NXGF"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-EJY2W0NXGF');
+    </script>
+    <style>
+        html, body {
+            width: 100%;
+            height: 100%;
+            margin: 0;
+            padding: 0;
+            background-color: #121212;
+            overflow: hidden;
+        }
+        #compose-App {
+            width: 100%;
+            height: 100%;
+        }
+    </style>
+</head>
+<body>
+    <div id="compose-App"></div>
+    <script>
+      // Check for browser requirement: Firefox or Safari only
+      window.addEventListener('DOMContentLoaded', function() {
+          var userAgent = navigator.userAgent.toLowerCase();
+          var isFirefox = userAgent.indexOf('firefox') > -1;
+          var isSafari = userAgent.indexOf('safari') > -1 && userAgent.indexOf('chrome') == -1 && userAgent.indexOf('chromium') == -1;
+          if (!isFirefox && !isSafari) {
+              var banner = document.createElement('div');
+              banner.style.position = 'fixed';
+              banner.style.top = '0';
+              banner.style.left = '0';
+              banner.style.width = '100%';
+              banner.style.backgroundColor = '#e63946';
+              banner.style.color = '#ffffff';
+              banner.style.textAlign = 'center';
+              banner.style.padding = '12px 10px';
+              banner.style.fontSize = '14px';
+              banner.style.fontWeight = 'bold';
+              banner.style.fontFamily = 'system-ui, -apple-system, sans-serif';
+              banner.style.zIndex = '9999';
+              banner.innerHTML = '⚠️ Warning: Browsers must be Firefox or Safari only. Other browsers may not function correctly.';
+              
+              var closeBtn = document.createElement('span');
+              closeBtn.innerHTML = ' &times;';
+              closeBtn.style.cursor = 'pointer';
+              closeBtn.style.marginLeft = '15px';
+              closeBtn.style.fontSize = '18px';
+              closeBtn.onclick = function() {
+                  banner.remove();
+              };
+              banner.appendChild(closeBtn);
+              document.body.appendChild(banner);
+          }
+      });
+    </script>
+    <script src="composeApp.js"></script>
+</body>
+</html>
+
