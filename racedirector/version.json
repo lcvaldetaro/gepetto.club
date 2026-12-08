@@ -1,7 +1,7 @@
 {
-  "versionName": "1.0.64",
-  "versionCodeMac": 644,
-  "versionCodeWindows": 635,
+  "versionName": "1.0.66",
+  "versionCodeMac": 664,
+  "versionCodeWindows": 665,
   "urlMacIntel": "https://github.com/lcvaldetaro/gepetto.club/releases/download/racedirector-current/gepetto-race-director-intel.dmg",
   "urlMacM1": "https://github.com/lcvaldetaro/gepetto.club/releases/download/racedirector-current/gepetto-race-director-m1.dmg",
   "urlWindows": "https://github.com/lcvaldetaro/gepetto.club/releases/download/racedirector-current/gepetto-race-director.msi"

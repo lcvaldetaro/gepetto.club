@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Conta-Voltas de Autorama Web - Sistema de Cronometragem Ao Vivo</title>
+    <link rel="canonical" href="https://gepetto.club/weblapcounter_pt.html">
+    <link rel="alternate" hreflang="pt" href="https://gepetto.club/weblapcounter_pt.html">
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+
+    <style>
+        :root {
+            --primary-color: #e63946;
+            --secondary-color: #1d3557;
+            --accent-color: #a8dadc;
+            --bg-color: #f1faee;
+            --text-color: #1d3557;
+            --light-text: #f1faee;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: var(--text-color);
+            background-color: var(--bg-color);
+        }
+
+        header {
+            background: linear-gradient(135deg, var(--secondary-color) 0%, #457b9d 100%);
+            color: var(--light-text);
+            padding: 4rem 2rem;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .header-content {
+            position: relative;
+            z-index: 2;
+        }
+
+        header h1 {
+            font-size: 3.5rem;
+            margin-bottom: 1rem;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        header p {
+            font-size: 1.25rem;
+            opacity: 0.9;
+            max-width: 800px;
+            margin: 0 auto 2rem;
+        }
+
+        .cta-button {
+            display: inline-block;
+            background-color: var(--primary-color);
+            color: white;
+            padding: 1rem 2rem;
+            text-decoration: none;
+            border-radius: 50px;
+            font-weight: bold;
+            font-size: 1.2rem;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            box-shadow: 0 4px 15px rgba(230, 57, 70, 0.4);
+        }
+
+        .cta-button:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 6px 20px rgba(230, 57, 70, 0.6);
+        }
+
+        section {
+            padding: 5rem 2rem;
+            max-width: 1100px;
+            margin: 0 auto;
+        }
+
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+
+        .feature-card {
+            background: white;
+            padding: 2rem;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+            text-align: center;
+            transition: transform 0.3s ease;
+        }
+
+        .feature-card:hover {
+            transform: translateY(-10px);
+        }
+
+        .feature-card i {
+            font-size: 3rem;
+            color: var(--primary-color);
+            margin-bottom: 1.5rem;
+        }
+
+        .feature-card h3 {
+            margin-bottom: 1rem;
+            color: var(--secondary-color);
+        }
+
+        .how-it-works {
+            background-color: #fff;
+            border-radius: 20px;
+            padding: 3rem;
+            margin-top: 2rem;
+        }
+
+        .step {
+            display: flex;
+            align-items: center;
+            margin-bottom: 3rem;
+        }
+
+        .step:nth-child(even) {
+            flex-direction: row-reverse;
+        }
+
+        .step-content {
+            flex: 1;
+            padding: 0 2rem;
+        }
+
+        .step-image {
+            flex: 1;
+            text-align: center;
+        }
+
+        .step-image img {
+            max-width: 100%;
+            border-radius: 10px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+        }
+
+        .step-number {
+            background-color: var(--primary-color);
+            color: white;
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            margin-bottom: 1rem;
+        }
+
+        .screenshots {
+            background-color: var(--secondary-color);
+            color: white;
+            text-align: center;
+            max-width: 100%;
+        }
+
+        .screenshots h2 {
+            margin-bottom: 3rem;
+            color: var(--accent-color);
+        }
+
+        .screenshot-container {
+            display: flex;
+            overflow-x: auto;
+            gap: 2rem;
+            padding: 2rem;
+            scrollbar-width: thin;
+        }
+
+        .screenshot-container img {
+            height: 500px;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+        }
+
+        footer {
+            background-color: var(--secondary-color);
+            color: white;
+            padding: 3rem 2rem;
+            text-align: center;
+        }
+
+        .footer-links {
+            margin-bottom: 2rem;
+        }
+
+        .footer-links a {
+            color: var(--accent-color);
+            margin: 0 1rem;
+            text-decoration: none;
+        }
+
+        @media (max-width: 768px) {
+            .step {
+                flex-direction: column !important;
+                text-align: center;
+            }
+
+            .step-content {
+                padding: 2rem 0;
+            }
+
+            header h1 {
+                font-size: 2.5rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="header-content">
+            <img src="icon.png" alt="App Icon" style="width: 120px; border-radius: 25px; margin-bottom: 2rem; box-shadow: 0 10px 20px rgba(0,0,0,0.3);">
+            <h1>Visualizador Web do Conta-Voltas</h1>
+            <p>Acompanhe e assista às suas corridas de autorama em tempo real. Sem downloads ou instalações necessárias — basta abrir o visualizador web, conectar e aproveitar. <strong>Nota: Os navegadores suportados são apenas o Firefox ou Safari.</strong></p>
+            <a href="http://lapcounter.gepetto.club/lapcounter/gepettolapcounter.html" class="cta-button">Iniciar Aplicativo Web</a>
+        </div>
+    </header>
+
+    <section id="features">
+        <h2 style="text-align: center; margin-bottom: 3rem; font-size: 2.5rem;">Recursos da Versão Web</h2>
+        <div class="features-grid">
+            <div class="feature-card">
+                <i class="fas fa-window-maximize"></i>
+                <h3>Instalação Zero</h3>
+                <p>Execute o painel de cronometragem diretamente no Firefox ou Safari. Perfeito para smart TVs, tablets, PCs ou celulares secundários.</p>
+            </div>
+            <div class="feature-card">
+                <i class="fas fa-sync-alt"></i>
+                <h3>Sincronização WebSocket</h3>
+                <p>Estabelece uma conexão direta de rede com o servidor do seu celular câmera para atualizações de posições sem atraso.</p>
+            </div>
+            <div class="feature-card">
+                <i class="fas fa-users"></i>
+                <h3>Telas Multi-Dispositivos</h3>
+                <p>Conecte telas de espectadores ilimitadas simultaneamente para que todos na pista acompanhem as estatísticas atuais dos pilotos.</p>
+            </div>
+            <div class="feature-card">
+                <i class="fas fa-mobile-alt"></i>
+                <h3>Layout Responsivo</h3>
+                <p>Interface adaptável desenvolvida com Compose Multiplatform, exibindo visuais perfeitos em telas pequenas ou grandes.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="screenshots" class="screenshots" style="background-color: #1d3557; color: white; padding: 5rem 0;">
+        <h2>A Experiência</h2>
+        <div class="screenshot-container">
+            <img src="AndroidTvMain.png" alt="Scoreboard Dashboard">
+            <img src="topScreenPortrait.png" alt="Main Dashboard">
+            <img src="managerPortrait.png" alt="Race Manager">
+            <img src="RaceResulsPortraitLight.png" alt="Detailed Race Results">
+            <img src="AndroidTvBillboard.png" alt="Billboard Standings view">
+        </div>
+    </section>
+
+    <section id="how-it-works">
+        <h2 style="text-align: center; margin-bottom: 4rem; font-size: 2.5rem;">Configuração Simples</h2>
+
+        <div class="how-it-works">
+            <div class="step">
+                <div class="step-content">
+                    <div class="step-number">1</div>
+                    <h3>Iniciar Servidor da Câmera</h3>
+                    <p>Abra o aplicativo principal no seu celular, posicione a câmera sobre a pista e toque na bandeira de largada para ativar o servidor de cronometragem.</p>
+                </div>
+                <div class="step-image">
+                    <img src="cameraPortrait.jpg" alt="Iniciar Servidor da Câmera">
+                </div>
+            </div>
+
+            <div class="step">
+                <div class="step-content">
+                    <div class="step-number">2</div>
+                    <h3>Obter Dados de Conexão</h3>
+                    <p>Vá em Configurações para encontrar o Endereço IP Local do celular câmera. Certifique-se de que a Porta do WebSocket esteja configurada (ex: 8080).</p>
+                </div>
+                <div class="step-image">
+                    <img src="managerPortrait.png" alt="Obter Dados de Conexão">
+                </div>
+            </div>
+
+            <div class="step">
+                <div class="step-content">
+                    <div class="step-number">3</div>
+                    <h3>Conectar o App Web</h3>
+                    <p>Abra o link do visualizador web, digite o endereço IP e a porta, e clique em Conectar. Nota: todos os dispositivos devem estar na mesma rede Wi-Fi local.</p>
+                    <p style="margin-top: 1rem; color: #e63946; font-weight: bold;"><i class="fas fa-exclamation-triangle"></i> Requisito do Navegador: Os navegadores devem ser apenas Firefox ou Safari.</p>
+                </div>
+                <div class="step-image">
+                    <img src="AndroidTvBillboard.png" alt="Conectar o App Web">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-links">
+            <a href="index.html">Início</a>
+            <a href="lapcounter_pt.html">Versão Android</a>
+            <a href="http://lapcounter.gepetto.club/lapcounter/gepettolapcounter.html">versão web do conta-voltas</a>
+            <a href="privacypolicy.html">Política de Privacidade</a>
+            <a href="#">Suporte</a>
+        </div>
+        <p>&copy; 2026 Gepetto's Club Workshop. Desenvolvido com paixão para entusiastas do autorama.</p>
+    </footer>
+</body>
+</html>

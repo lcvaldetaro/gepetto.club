@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Slot Car Rundenzähler - Native Desktop-Version (macOS & Windows)</title>
+    <link rel="canonical" href="https://gepetto.club/gepettolapcounterdesktop_de.html">
+    <link rel="alternate" hreflang="de" href="https://gepetto.club/gepettolapcounterdesktop_de.html">
+
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-EJY2W0NXGF"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-EJY2W0NXGF');
+      gtag('event', 'website_lapcounter_desktop_main_load');
+    </script>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+
+    <style>
+        :root {
+            --primary-color: #e63946;
+            --secondary-color: #1d3557;
+            --accent-color: #a8dadc;
+            --bg-color: #f1faee;
+            --text-color: #1d3557;
+            --light-text: #f1faee;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: var(--text-color);
+            background-color: var(--bg-color);
+        }
+
+        header {
+            background: linear-gradient(135deg, var(--secondary-color) 0%, #457b9d 100%);
+            color: var(--light-text);
+            padding: 4rem 2rem;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .header-content {
+            position: relative;
+            z-index: 2;
+        }
+
+        header h1 {
+            font-size: 3.5rem;
+            margin-bottom: 1rem;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        header p {
+            font-size: 1.25rem;
+            opacity: 0.9;
+            max-width: 800px;
+            margin: 0 auto 2rem;
+        }
+
+        .cta-container {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 1.5rem;
+            margin-top: 1.5rem;
+        }
+
+        .cta-button {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.75rem;
+            background-color: var(--primary-color);
+            color: white;
+            padding: 1rem 2rem;
+            text-decoration: none;
+            border-radius: 50px;
+            font-weight: bold;
+            font-size: 1.2rem;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            box-shadow: 0 4px 15px rgba(230, 57, 70, 0.4);
+        }
+
+        .cta-button.windows {
+            background-color: #2a6f97;
+            box-shadow: 0 4px 15px rgba(42, 111, 151, 0.4);
+        }
+
+        .cta-button:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 6px 20px rgba(230, 57, 70, 0.6);
+        }
+
+        .cta-button.windows:hover {
+            box-shadow: 0 6px 20px rgba(42, 111, 151, 0.6);
+        }
+
+        section {
+            padding: 5rem 2rem;
+            max-width: 1100px;
+            margin: 0 auto;
+        }
+
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+
+        .feature-card {
+            background: white;
+            padding: 2rem;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+            text-align: center;
+            transition: transform 0.3s ease;
+        }
+
+        .feature-card:hover {
+            transform: translateY(-10px);
+        }
+
+        .feature-card i {
+            font-size: 3rem;
+            color: var(--primary-color);
+            margin-bottom: 1.5rem;
+        }
+
+        .feature-card h3 {
+            margin-bottom: 1rem;
+            color: var(--secondary-color);
+        }
+
+        .how-it-works {
+            background-color: #fff;
+            border-radius: 20px;
+            padding: 3rem;
+            margin-top: 2rem;
+        }
+
+        .step {
+            display: flex;
+            align-items: center;
+            margin-bottom: 3rem;
+        }
+
+        .step:nth-child(even) {
+            flex-direction: row-reverse;
+        }
+
+        .step-content {
+            flex: 1;
+            padding: 0 2rem;
+        }
+
+        .step-image {
+            flex: 1;
+            text-align: center;
+        }
+
+        .step-image img {
+            max-width: 100%;
+            border-radius: 10px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+        }
+
+        .step-number {
+            background-color: var(--primary-color);
+            color: white;
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            margin-bottom: 1rem;
+        }
+
+        .screenshots {
+            background-color: var(--secondary-color);
+            color: white;
+            text-align: center;
+            max-width: 100%;
+        }
+
+        .screenshots h2 {
+            margin-bottom: 3rem;
+            color: var(--accent-color);
+        }
+
+        .screenshot-container {
+            display: flex;
+            overflow-x: auto;
+            gap: 2rem;
+            padding: 2rem;
+            scrollbar-width: thin;
+        }
+
+        .screenshot-container img {
+            height: 500px;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+        }
+
+        footer {
+            background-color: var(--secondary-color);
+            color: white;
+            padding: 3rem 2rem;
+            text-align: center;
+        }
+
+        .footer-links {
+            margin-bottom: 2rem;
+        }
+
+        .footer-links a {
+            color: var(--accent-color);
+            margin: 0 1rem;
+            text-decoration: none;
+        }
+
+        @media (max-width: 768px) {
+            .step {
+                flex-direction: column !important;
+                text-align: center;
+            }
+
+            .step-content {
+                padding: 2rem 0;
+            }
+
+            header h1 {
+                font-size: 2.5rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="header-content">
+            <img src="icon.png" alt="App Icon" style="width: 120px; border-radius: 25px; margin-bottom: 2rem; box-shadow: 0 10px 20px rgba(0,0,0,0.3);">
+            <h1>Rundenzähler Desktop</h1>
+            <p>Bringen Sie die professionelle Zeitmessung und Rennverwaltung auf den großen Bildschirm. Laden Sie die native Desktop-App herunter, um Ihre Rennen unter macOS und Windows zu überwachen, zu verwalten und anzuzeigen.</p>
+            <div class="cta-container">
+                <a href="https://github.com/lcvaldetaro/gepetto.club/releases/download/lapcounter-current/gepettolapcounter-m1.dmg" class="cta-button mac" onclick="if(typeof gtag === 'function') { gtag('event', 'website_lapcounter_download_mac_m1'); }"><i class="fab fa-apple"></i> Für macOS herunterladen (Apple Silicon)</a>
+                <a href="https://github.com/lcvaldetaro/gepetto.club/releases/download/lapcounter-current/gepettolapcounter-intel.dmg" class="cta-button mac" onclick="if(typeof gtag === 'function') { gtag('event', 'website_lapcounter_download_mac_intel'); }"><i class="fab fa-apple"></i> Für macOS herunterladen (Intel)</a>
+                <a href="https://github.com/lcvaldetaro/gepetto.club/releases/download/lapcounter-current/gepettolapcounter.msi" class="cta-button windows" onclick="if(typeof gtag === 'function') { gtag('event', 'website_lapcounter_download_windows'); }"><i class="fab fa-windows"></i> Für Windows herunterladen (.msi)</a>
+            </div>
+        </div>
+    </header>
+
+    <section id="features">
+        <h2 style="text-align: center; margin-bottom: 3rem; font-size: 2.5rem;">Features der Desktop-Version</h2>
+        <div class="features-grid">
+            <div class="feature-card">
+                <i class="fas fa-desktop"></i>
+                <h3>Native App-Performance</h3>
+                <p>Genießen Sie eine extrem performante native Desktop-App für macOS und Windows mit direkter UI-Reaktion und ohne Latenzen.</p>
+            </div>
+            <div class="feature-card">
+                <i class="fas fa-expand-arrows-alt"></i>
+                <h3>Großer Bildschirm</h3>
+                <p>Perfekt für Projektionsflächen, Smart-TVs oder sekundäre PC-Monitore direkt an Ihrer Rennstrecke.</p>
+            </div>
+            <div class="feature-card">
+                <i class="fas fa-camera"></i>
+                <h3>Flexible Kameraunterstützung</h3>
+                <p>Verwenden Sie eine direkt an Ihren Computer angeschlossene USB-Kamera oder verbinden Sie sich drahtlos über das lokale Netzwerk via WebSockets mit Ihrem Kamerahandy.</p>
+            </div>
+            <div class="feature-card">
+                <i class="fas fa-plug"></i>
+                <h3>Akkuschonend</h3>
+                <p>Starten Sie lange Rennsitzungen, ohne den Akku Ihres Handys zu entleeren. Einfach am Computer anschließen und loslegen.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="screenshots" class="screenshots" style="background-color: #1d3557; color: white; padding: 5rem 0;">
+        <h2>Das Erlebnis</h2>
+        <div class="screenshot-container">
+            <img src="AndroidTvMain.png" alt="Scoreboard Dashboard">
+            <img src="topScreenPortrait.png" alt="Main Dashboard">
+            <img src="managerPortrait.png" alt="Race Manager">
+            <img src="RaceResulsPortraitLight.png" alt="Detailed Race Results">
+            <img src="AndroidTvBillboard.png" alt="Billboard Standings view">
+        </div>
+    </section>
+
+    <section id="how-it-works">
+        <h2 style="text-align: center; margin-bottom: 4rem; font-size: 2.5rem;">Einfache Einrichtung</h2>
+
+        <div class="how-it-works">
+            <div class="step">
+                <div class="step-content">
+                    <div class="step-number">1</div>
+                    <h3>App installieren</h3>
+                    <p>Laden Sie oben das passende Installationsprogramm für Ihr System herunter. Unter macOS die DMG-Datei einbinden und App kopieren. Unter Windows die MSI-Installationsdatei ausführen.</p>
+                </div>
+                <div class="step-image">
+                    <img src="AndroidTvMain.png" alt="App installieren">
+                </div>
+            </div>
+
+            <div class="step">
+                <div class="step-content">
+                    <div class="step-number">2</div>
+                    <h3>Kamera einrichten</h3>
+                    <p>Positionieren Sie eine Kamera über der Strecke. Sie können entweder die App auf Ihrem Kamerahandy starten, damit es als drahtloser Server fungiert, oder eine USB-Kamera direkt an Ihren Computer anschließen.</p>
+                </div>
+                <div class="step-image">
+                    <img src="cameraPortrait.jpg" alt="Kamera einrichten">
+                </div>
+            </div>
+
+            <div class="step">
+                <div class="step-content">
+                    <div class="step-number">3</div>
+                    <h3>Verbinden und Loslegen</h3>
+                    <p>Öffnen Sie die Desktop-App. Wenn Sie ein Kamerahandy verwenden, wird dieses automatisch im selben lokalen WLAN-Netzwerk erkannt. Wenn Sie eine USB-Kamera verwenden, wählen Sie diese direkt in den App-Einstellungen aus.</p>
+                </div>
+                <div class="step-image">
+                    <img src="AndroidTvBillboard.png" alt="Verbinden und Loslegen">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-links">
+            <a href="index.html">Startseite</a>
+            <a href="lapcounter_de.html">Android-Version</a>
+            <a href="weblapcounter_de.html">Web-Version</a>
+            <a href="privacypolicy.html">Datenschutzrichtlinie</a>
+            <a href="#">Support</a>
+        </div>
+        <p>&copy; 2026 Gepettos Club Werkstatt. Mit Leidenschaft für Enthusiasten auf der ganzen Welt gebaut.</p>
+    </footer>
+</body>
+</html>

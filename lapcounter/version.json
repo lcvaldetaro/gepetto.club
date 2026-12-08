@@ -1,7 +1,7 @@
 {
-  "versionName": "2.0.94",
-  "versionCodeMac": 2944,
-  "versionCodeWindows": 2945,
+  "versionName": "2.0.96",
+  "versionCodeMac": 2964,
+  "versionCodeWindows": 2965,
   "urlMacIntel": "https://github.com/lcvaldetaro/gepetto.club/releases/download/lapcounter-current/gepettolapcounter-intel.dmg",
   "urlMacM1": "https://github.com/lcvaldetaro/gepetto.club/releases/download/lapcounter-current/gepettolapcounter-m1.dmg",
   "urlWindows": "https://github.com/lcvaldetaro/gepetto.club/releases/download/lapcounter-current/gepettolapcounter.msi"
