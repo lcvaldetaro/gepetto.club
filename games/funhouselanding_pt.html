@@ -1,0 +1,484 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gepetto's Fun House - 34 Jogos Clássicos, Aventuras de Texto e Cooperativo Wi-Fi</title>
+    <link rel="canonical" href="https://gepetto.club/games/funhouselanding_pt.html">
+    <link rel="alternate" hreflang="en" href="https://gepetto.club/games/funhouselanding_en.html">
+    <link rel="alternate" hreflang="pt" href="https://gepetto.club/games/funhouselanding_pt.html">
+    <link rel="alternate" hreflang="es" href="https://gepetto.club/games/funhouselanding_es.html">
+    <link rel="alternate" hreflang="fr" href="https://gepetto.club/games/funhouselanding_fr.html">
+    <link rel="alternate" hreflang="it" href="https://gepetto.club/games/funhouselanding_it.html">
+    <link rel="alternate" hreflang="de" href="https://gepetto.club/games/funhouselanding_de.html">
+    <link rel="alternate" hreflang="x-default" href="https://gepetto.club/games/funhouselanding.html">
+
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-EJY2W0NXGF"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-EJY2W0NXGF');
+      gtag('event', 'website_funhouse_main_load');
+    </script>
+
+    <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+
+    <style>
+        :root {
+            --primary-color: #e63946;
+            --secondary-color: #1d3557;
+            --accent-color: #a8dadc;
+            --bg-color: #f1faee;
+            --text-color: #1d3557;
+            --light-text: #f1faee;
+            --card-shadow: 0 10px 30px rgba(0,0,0,0.08);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: var(--text-color);
+            background-color: var(--bg-color);
+        }
+
+        header {
+            background: linear-gradient(135deg, var(--secondary-color) 0%, #457b9d 100%);
+            color: var(--light-text);
+            padding: 4rem 2rem;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .header-content {
+            position: relative;
+            z-index: 2;
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        header h1 {
+            font-size: 3.2rem;
+            margin-bottom: 1rem;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        header p.subtitle {
+            font-size: 1.3rem;
+            opacity: 0.95;
+            margin: 0 auto 2rem;
+            line-height: 1.6;
+        }
+
+        .hero-buttons {
+            display: flex;
+            justify-content: center;
+            gap: 1.2rem;
+            flex-wrap: wrap;
+            margin-top: 2rem;
+        }
+
+        .cta-button {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.6rem;
+            background-color: var(--primary-color);
+            color: white;
+            padding: 0.9rem 1.8rem;
+            text-decoration: none;
+            border-radius: 50px;
+            font-weight: bold;
+            font-size: 1.1rem;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            box-shadow: 0 4px 15px rgba(230, 57, 70, 0.4);
+        }
+
+        .cta-button.secondary {
+            background-color: transparent;
+            border: 2px solid var(--accent-color);
+            color: var(--accent-color);
+            box-shadow: none;
+        }
+
+        .cta-button:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 6px 20px rgba(230, 57, 70, 0.6);
+        }
+
+        .cta-button.secondary:hover {
+            background-color: rgba(168, 218, 220, 0.15);
+            box-shadow: 0 6px 20px rgba(168, 218, 220, 0.2);
+        }
+
+        section {
+            padding: 4.5rem 2rem;
+            max-width: 1100px;
+            margin: 0 auto;
+        }
+
+        .pillars-section {
+            background: white;
+            border-radius: 20px;
+            box-shadow: var(--card-shadow);
+            padding: 2.5rem;
+            margin: -3rem auto 3rem;
+            position: relative;
+            z-index: 10;
+            max-width: 1000px;
+        }
+
+        .pillars-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 2rem;
+            text-align: center;
+        }
+
+        .pillar-item i {
+            font-size: 2.4rem;
+            color: var(--primary-color);
+            margin-bottom: 1rem;
+        }
+
+        .pillar-item h4 {
+            font-size: 1.2rem;
+            color: var(--secondary-color);
+            margin-bottom: 0.5rem;
+        }
+
+        .pillar-item p {
+            font-size: 0.95rem;
+            color: #555;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 2.4rem;
+            color: var(--secondary-color);
+            margin-bottom: 1rem;
+        }
+
+        .section-subtitle {
+            text-align: center;
+            color: #666;
+            max-width: 700px;
+            margin: 0 auto 3rem;
+            font-size: 1.1rem;
+        }
+
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+
+        .feature-card {
+            background: white;
+            padding: 2rem;
+            border-radius: 15px;
+            box-shadow: var(--card-shadow);
+            text-align: center;
+            transition: transform 0.3s ease;
+        }
+
+        .feature-card:hover {
+            transform: translateY(-8px);
+        }
+
+        .feature-card i {
+            font-size: 2.8rem;
+            color: var(--primary-color);
+            margin-bottom: 1.2rem;
+        }
+
+        .feature-card h3 {
+            margin-bottom: 0.8rem;
+            color: var(--secondary-color);
+        }
+
+        .feature-card p {
+            font-size: 0.95rem;
+            color: #666;
+        }
+
+        .downloads-section {
+            background-color: var(--secondary-color);
+            color: white;
+            border-radius: 30px;
+            padding: 4rem 2rem;
+            text-align: center;
+            margin: 4rem auto;
+        }
+
+        .downloads-section h2 {
+            font-size: 2.5rem;
+            color: var(--accent-color);
+            margin-bottom: 1rem;
+        }
+
+        .downloads-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+            text-align: left;
+        }
+
+        .download-card {
+            background: rgba(255, 255, 255, 0.08);
+            border: 1px solid rgba(255, 255, 255, 0.15);
+            border-radius: 20px;
+            padding: 2rem;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        .download-card h3 {
+            color: white;
+            font-size: 1.4rem;
+            margin-bottom: 0.8rem;
+            display: flex;
+            align-items: center;
+            gap: 0.6rem;
+        }
+
+        .download-card p {
+            color: #d0d8e2;
+            font-size: 0.95rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .download-btn-group {
+            display: flex;
+            flex-direction: column;
+            gap: 0.8rem;
+        }
+
+        .btn-download {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.5rem;
+            padding: 0.8rem 1.2rem;
+            border-radius: 10px;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 0.95rem;
+            transition: background 0.3s ease;
+        }
+
+        .btn-android {
+            background-color: #2a9d8f;
+            color: white;
+        }
+
+        .btn-android:hover {
+            background-color: #218378;
+        }
+
+        .btn-mac {
+            background-color: #e63946;
+            color: white;
+        }
+
+        .btn-mac:hover {
+            background-color: #c92a37;
+        }
+
+        .btn-windows {
+            background-color: #457b9d;
+            color: white;
+        }
+
+        .btn-windows:hover {
+            background-color: #376582;
+        }
+
+        .btn-web {
+            background-color: #e9c46a;
+            color: #1d3557;
+        }
+
+        .btn-web:hover {
+            background-color: #d4af54;
+        }
+
+        .disclaimer-note {
+            margin-top: 2.5rem;
+            font-size: 0.9rem;
+            color: #666;
+            text-align: center;
+        }
+
+        footer {
+            background-color: var(--secondary-color);
+            color: white;
+            padding: 3rem 2rem;
+            text-align: center;
+        }
+
+        .footer-links {
+            margin-bottom: 1.5rem;
+        }
+
+        .footer-links a {
+            color: var(--accent-color);
+            margin: 0 1rem;
+            text-decoration: none;
+            font-weight: 500;
+        }
+
+        .footer-links a:hover {
+            text-decoration: underline;
+        }
+
+        @media (max-width: 768px) {
+            header h1 {
+                font-size: 2.3rem;
+            }
+
+            .pillars-section {
+                padding: 1.5rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="header-content">
+            <img src="../funhouseicon.png" alt="Ícone do Gepetto's Fun House" style="width: 110px; border-radius: 22px; margin-bottom: 1.2rem; box-shadow: 0 10px 20px rgba(0,0,0,0.3);">
+            <h1>Gepetto's Fun House</h1>
+            <p class="subtitle"><strong>34 jogos clássicos em uma sala de jogos completa.</strong> Curta aventuras de texto solo e cooperativas por Wi-Fi local, sucessos arcade retrô, jogos de estratégia, cartas e a histórica Eliza de 1966.</p>
+            <div class="hero-buttons">
+                <a href="#downloads" class="cta-button" onclick="if(typeof gtag === 'function') { gtag('event', 'website_funhouse_hero_click_downloads'); }"><i class="fas fa-download"></i> Baixar Fun House</a>
+                <a href="http://gepetto.club/games/funhouse.html" class="cta-button secondary" onclick="if(typeof gtag === 'function') { gtag('event', 'website_funhouse_hero_launch_web'); }"><i class="fas fa-globe"></i> Jogar no Navegador</a>
+                <a href="#games" class="cta-button secondary" onclick="if(typeof gtag === 'function') { gtag('event', 'website_funhouse_hero_click_games'); }"><i class="fas fa-gamepad"></i> Explorar Jogos</a>
+            </div>
+        </div>
+    </header>
+
+    <div class="pillars-section">
+        <div class="pillars-grid">
+            <div class="pillar-item">
+                <i class="fas fa-dice"></i>
+                <h4>34 Jogos Clássicos</h4>
+                <p>Aventuras de texto, ação arcade retrô, quebra-cabeças de estratégia, jogos de cartas e o histórico chatbot Eliza em um só app.</p>
+            </div>
+            <div class="pillar-item">
+                <i class="fas fa-wifi"></i>
+                <h4>Multijogador por Wi-Fi Local</h4>
+                <p>Crie ou participe de uma aventura compartilhada com amigos e família na mesma rede Wi-Fi em 12 mundos multijogador.</p>
+            </div>
+            <div class="pillar-item">
+                <i class="fas fa-universal-access"></i>
+                <h4>Feito para Jogar Hoje</h4>
+                <p>Botões de direção na tela, bloco de notas integrado, narração opcional por voz (TTS) e progresso salvo.</p>
+            </div>
+        </div>
+    </div>
+
+    <section id="games">
+        <h2 class="section-title">O que há no Fun House</h2>
+        <p class="section-subtitle">Seja para cinco minutos rápidos de Pinball ou uma noite explorando cavernas misteriosas com amigos, sempre há algo pronto para jogar.</p>
+
+        <div class="features-grid">
+            <div class="feature-card">
+                <i class="fas fa-compass"></i>
+                <h3>Aventuras de Texto Solo e Multijogador</h3>
+                <p>Explore 22 mundos interativos—12 com cooperativo via Wi-Fi local—incluindo Fun House, Lost Island, Space Station Aegis, Colossal Cave Adventure, Mystery Mansion, Orb of Zot, a trilogia Wander e histórias clássicas como O Mágico de Oz, Pinóquio, Robin Hood e Alice no País das Maravilhas.</p>
+            </div>
+            <div class="feature-card">
+                <i class="fas fa-rocket"></i>
+                <h3>Ação Arcade</h3>
+                <p>Diversão arcade retrô para uma pausa rápida: Pinball, Alien Invaders, Paddle Ball e Retro Circuit.</p>
+            </div>
+            <div class="feature-card">
+                <i class="fas fa-chess"></i>
+                <h3>Habilidade e Estratégia</h3>
+                <p>Teste seu raciocínio e reflexos com Xadrez, Forca (Hangman) e Space Wars.</p>
+            </div>
+            <div class="feature-card">
+                <i class="fas fa-coins"></i>
+                <h3>Jogos de Azar</h3>
+                <p>Tente a sorte em Blackjack, Pôquer, Roleta, Caça-Níqueis e Craps usando Liras virtuais apenas para entretenimento.</p>
+            </div>
+            <div class="feature-card">
+                <i class="fas fa-comments"></i>
+                <h3>Chatbots Históricos e Quebra-Cabeças</h3>
+                <p>Converse com Eliza—o famoso chatbot conversacional de 1966—e desafie sua lógica em Operações Lógicas de Bits.</p>
+            </div>
+            <div class="feature-card">
+                <i class="fas fa-headphones"></i>
+                <h3>Controles Modernos e Narração</h3>
+                <p>Use botões de direção na tela, anote pistas nas notas integradas, ouça com narração opcional por voz e continue jogos salvos a qualquer hora.</p>
+            </div>
+        </div>
+
+        <p class="disclaimer-note">Nota: Todos os jogos de cassino e azar usam "Liras" virtuais apenas para entretenimento. Liras não têm valor real e não podem ser trocadas por dinheiro ou prêmios.</p>
+    </section>
+
+    <section id="downloads" class="downloads-section">
+        <h2>Baixar Gepetto's Fun House</h2>
+        <p style="max-width: 650px; margin: 0 auto; color: #d0d8e2;">Baixe o Fun House para Android, macOS ou Windows, ou jogue diretamente no seu navegador.</p>
+
+        <div class="downloads-grid">
+            <!-- Android -->
+            <div class="download-card">
+                <div>
+                    <h3><i class="fab fa-android" style="color: #2a9d8f;"></i> App Android</h3>
+                    <p>Jogue todos os 34 jogos em celulares e tablets Android, incluindo hospedagem e participação em partidas multijogador via Wi-Fi local.</p>
+                </div>
+                <div class="download-btn-group">
+                    <a href="https://play.google.com/store/apps/details?id=com.gepetto.gamescollection" class="btn-download btn-android" onclick="if(typeof gtag === 'function') { gtag('event', 'website_funhouse_download_android'); }"><i class="fab fa-google-play"></i> Baixar no Google Play</a>
+                </div>
+            </div>
+
+            <!-- Desktop -->
+            <div class="download-card">
+                <div>
+                    <h3><i class="fas fa-desktop" style="color: #e63946;"></i> Desktop (macOS e Windows)</h3>
+                    <p>Aplicativo nativo para computador com suporte completo a teclado e mouse, jogos salvos e multijogador por Wi-Fi local.</p>
+                </div>
+                <div class="download-btn-group">
+                    <a href="https://github.com/lcvaldetaro/FunHouse/releases/download/funhouse-current/funhouse-m1.dmg" class="btn-download btn-mac" onclick="if(typeof gtag === 'function') { gtag('event', 'website_funhouse_download_mac_m1'); }"><i class="fab fa-apple"></i> macOS (Apple Silicon)</a>
+                    <a href="https://github.com/lcvaldetaro/FunHouse/releases/download/funhouse-current/funhouse-intel.dmg" class="btn-download btn-mac" onclick="if(typeof gtag === 'function') { gtag('event', 'website_funhouse_download_mac_intel'); }"><i class="fab fa-apple"></i> macOS (Intel)</a>
+                    <a href="https://github.com/lcvaldetaro/FunHouse/releases/download/funhouse-current/funhouse.msi" class="btn-download btn-windows" onclick="if(typeof gtag === 'function') { gtag('event', 'website_funhouse_download_windows'); }"><i class="fab fa-windows"></i> Windows (.msi)</a>
+                </div>
+            </div>
+
+            <!-- Web Version -->
+            <div class="download-card">
+                <div>
+                    <h3><i class="fas fa-globe" style="color: #e9c46a;"></i> Versão Web</h3>
+                    <p>Abra o Fun House diretamente no navegador, sem precisar instalar nada.</p>
+                </div>
+                <div class="download-btn-group">
+                    <a href="http://gepetto.club/games/funhouse.html" class="btn-download btn-web" onclick="if(typeof gtag === 'function') { gtag('event', 'website_funhouse_launch_web'); }"><i class="fas fa-external-link-alt"></i> Abrir Versão Web</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-links">
+            <a href="../gepetto_pt.html">Início do Club do Gepetto</a>
+            <a href="#games">Jogos</a>
+            <a href="#downloads">Downloads</a>
+            <a href="../privacypolicy.html">Política de Privacidade</a>
+        </div>
+        <p>&copy; 2026 Oficina do Club do Gepetto. Feito com paixão para entusiastas de todo o mundo.</p>
+    </footer>
+</body>
+</html>
